@@ -1,2 +1,2 @@
-# tools
-strumenti di analisi e ricerca prodotti da Storia Digitale nel DH UNICa
+# tools STORIA DIGITALE « DH UNICA
+Applicativi, database e flussi di lavoro nati dalla ricerca in Storia Digitale presso il DH UniCa.   Strumenti pensati per accompagnare tutte le fasi del lavoro storico: dalla digitalizzazione e analisi critica delle fonti fino alla restituzione visiva e pubblica dei risultati. Scopri le risorse sviluppate dal nostro gruppo di ricerca e sperimenta nuovi modi di esplorare i dati storici. 
